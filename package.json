@@ -1,0 +1,24 @@
+{
+  "name": "ai-teacher-pro",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build",
+    "start": "next start",
+    "electron": "wait-on http://localhost:3000 && electron .",
+    "desktop": "concurrently \"npm run dev\" \"npm run electron\""
+  },
+  "dependencies": {
+    "next": "latest",
+    "next-pwa": "^5.6.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "electron": "^43.0.0",
+    "electron-builder": "^26.15.3",
+    "wait-on": "^9.0.10"
+  }
+}
